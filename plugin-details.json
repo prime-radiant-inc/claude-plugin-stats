@@ -1,7 +1,7 @@
 {
-    "generated_at": "2026-11-30T19:34:07.886Z",
+    "generated_at": "2026-12-03T13:43:20.017Z",
     "installs_generated_at": "2026-11-27T06:00:22.490819+00:00",
-    "marketplace_sha": "0fbfda5a91f4adc311daca25acc99132f40f0b6e",
+    "marketplace_sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7",
     "models": [
         "claude-opus-4-7",
         "claude-sonnet-4-6"
@@ -3432,27 +3432,6 @@
                 "agents": [
                     {
                         "chars": {
-                            "always_on": 193,
-                            "on_invoke": 26743
-                        },
-                        "name": "llm2bedrock-log-ingestor"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 219,
-                            "on_invoke": 70189
-                        },
-                        "name": "llm2bedrock-code-rewriter"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 263,
-                            "on_invoke": 65776
-                        },
-                        "name": "llm2bedrock-prompt-evaluator"
-                    },
-                    {
-                        "chars": {
                             "always_on": 613,
                             "on_invoke": 5669
                         },
@@ -3468,14 +3447,35 @@
                     {
                         "chars": {
                             "always_on": 245,
-                            "on_invoke": 31745
+                            "on_invoke": 35395
                         },
                         "name": "llm2bedrock-code-analyzer"
                     },
                     {
                         "chars": {
+                            "always_on": 219,
+                            "on_invoke": 75976
+                        },
+                        "name": "llm2bedrock-code-rewriter"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 193,
+                            "on_invoke": 26743
+                        },
+                        "name": "llm2bedrock-log-ingestor"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 263,
+                            "on_invoke": 74649
+                        },
+                        "name": "llm2bedrock-prompt-evaluator"
+                    },
+                    {
+                        "chars": {
                             "always_on": 247,
-                            "on_invoke": 58070
+                            "on_invoke": 80553
                         },
                         "name": "llm2bedrock-report-generator"
                     }
@@ -3502,10 +3502,38 @@
                 "skills": [
                     {
                         "chars": {
-                            "always_on": 1040,
-                            "on_invoke": 34108
+                            "always_on": 1050,
+                            "on_invoke": 18977
                         },
-                        "name": "operate-on-aws"
+                        "name": "agent-advisor"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1052,
+                            "on_invoke": 15388
+                        },
+                        "name": "architect-for-startups"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 941,
+                            "on_invoke": 23097
+                        },
+                        "name": "azure-to-aws"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1054,
+                            "on_invoke": 16860
+                        },
+                        "name": "bedrock-migration-assessment"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1051,
+                            "on_invoke": 34165
+                        },
+                        "name": "claude-apps-to-bedrock"
                     },
                     {
                         "chars": {
@@ -3516,77 +3544,98 @@
                     },
                     {
                         "chars": {
-                            "always_on": 1024,
-                            "on_invoke": 23556
+                            "always_on": 982,
+                            "on_invoke": 10736
                         },
-                        "name": "start-building-for-startups"
+                        "name": "cost-regression-check"
                     },
                     {
                         "chars": {
-                            "always_on": 893,
-                            "on_invoke": 10650
-                        },
-                        "name": "knowledge-base-for-startups"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 1034,
-                            "on_invoke": 27904
-                        },
-                        "name": "heroku-to-aws"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 1045,
-                            "on_invoke": 20914
-                        },
-                        "name": "azure-to-aws"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 1029,
-                            "on_invoke": 10605
-                        },
-                        "name": "prompt-library-for-startups"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 549,
-                            "on_invoke": 11880
-                        },
-                        "name": "tf-best-practices"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 877,
-                            "on_invoke": 89393
-                        },
-                        "name": "llm-to-bedrock"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 1020,
-                            "on_invoke": 57360
+                            "always_on": 751,
+                            "on_invoke": 56953
                         },
                         "name": "gcp-to-aws"
                     },
                     {
                         "chars": {
-                            "always_on": 1063,
-                            "on_invoke": 13623
+                            "always_on": 1057,
+                            "on_invoke": 32314
                         },
-                        "name": "architect-for-startups"
+                        "name": "heroku-to-aws"
                     },
                     {
                         "chars": {
-                            "always_on": 1045,
-                            "on_invoke": 18397
+                            "always_on": 893,
+                            "on_invoke": 12436
                         },
-                        "name": "agent-advisor"
+                        "name": "knowledge-base-for-startups"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 989,
+                            "on_invoke": 109461
+                        },
+                        "name": "llm-to-bedrock"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 499,
+                            "on_invoke": 22742
+                        },
+                        "name": "monetize-for-startups"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1040,
+                            "on_invoke": 38182
+                        },
+                        "name": "operate-on-aws"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 849,
+                            "on_invoke": 2956
+                        },
+                        "name": "prefill-aws-activate-credits-application"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1065,
+                            "on_invoke": 11746
+                        },
+                        "name": "prompt-library-for-startups"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 510,
+                            "on_invoke": 9856
+                        },
+                        "name": "render-to-aws"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 900,
+                            "on_invoke": 4709
+                        },
+                        "name": "self-hosted-llm-batch-inference"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1024,
+                            "on_invoke": 25194
+                        },
+                        "name": "start-building-for-startups"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 549,
+                            "on_invoke": 14014
+                        },
+                        "name": "tf-best-practices"
                     }
                 ]
             },
-            "last_updated": "2026-10-20T16:04:27Z",
+            "last_updated": "2026-12-01T20:56:16Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Amazon Web Services"
@@ -3598,27 +3647,18 @@
                 "source": {
                     "path": "plugins/aws-startup-advisor",
                     "ref": "main",
-                    "sha": "b310d1c46b4ced6423a737542c92a3a22cfe9e96",
+                    "sha": "ac9c3f9e6636f5eb0dcc9611eaae248b0db47fc6",
                     "source": "git-subdir",
                     "url": "https://github.com/aws/agent-toolkit-for-aws.git"
                 }
             },
             "plugin": "aws-startup-advisor",
-            "sha": "b310d1c46b4ced6423a737542c92a3a22cfe9e96",
+            "sha": "ac9c3f9e6636f5eb0dcc9611eaae248b0db47fc6",
             "source": "aws-startup-advisor@claude-plugins-official",
-            "source_sha": "b310d1c46b4ced6423a737542c92a3a22cfe9e96",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 5398,
-                    "on_invoke": 222777
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 3636,
-                    "on_invoke": 162394
-                }
-            },
+            "source_sha": "ac9c3f9e6636f5eb0dcc9611eaae248b0db47fc6",
+            "tokens": {},
             "unique_installs": 1645,
-            "version": "2.0.3"
+            "version": "2.2.0"
         },
         "aws-transform@claude-plugins-official": {
             "components": {
@@ -8385,7 +8425,7 @@
                     {
                         "chars": {
                             "always_on": 148,
-                            "on_invoke": 9196
+                            "on_invoke": 14010
                         },
                         "name": "modernize-extract-rules"
                     },
@@ -8471,7 +8511,7 @@
                 "mcpServers": [],
                 "skills": []
             },
-            "last_updated": "2026-11-20T01:20:22Z",
+            "last_updated": "2026-12-01T09:19:25Z",
             "marketplace_entry": {
                 "author": {
                     "email": "support@anthropic.com",
@@ -8486,10 +8526,10 @@
             "plugin": "code-modernization",
             "sha": null,
             "source": "code-modernization@claude-plugins-official",
-            "source_sha": "d7d32797e7e02708d0bb00ffe8b8f2397dc1aea6",
+            "source_sha": "6f410661a18fefb6768fe37f5f6ffc599204eb10",
             "tokens": {},
             "unique_installs": 11550,
-            "version": "1.1.0"
+            "version": "1.2.0"
         },
         "code-review@claude-plugins-official": {
             "components": {
@@ -9062,200 +9102,6 @@
                 }
             },
             "unique_installs": 444092
-        },
-        "convex@claude-plugins-official": {
-            "components": {
-                "agents": [],
-                "commands": [
-                    {
-                        "chars": {
-                            "always_on": 270,
-                            "on_invoke": 725
-                        },
-                        "name": "quickstart"
-                    }
-                ],
-                "hooks": [
-                    "SessionStart",
-                    "PreToolUse",
-                    "Stop"
-                ],
-                "lspServers": [],
-                "mcpServers": [
-                    "convex"
-                ],
-                "skills": [
-                    {
-                        "chars": {
-                            "always_on": 249,
-                            "on_invoke": 555
-                        },
-                        "name": "crons"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 502,
-                            "on_invoke": 2080
-                        },
-                        "name": "suggest"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 247,
-                            "on_invoke": 3754
-                        },
-                        "name": "billing"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 250,
-                            "on_invoke": 783
-                        },
-                        "name": "migrate"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 563,
-                            "on_invoke": 17292
-                        },
-                        "name": "labs-quickstart"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 276,
-                            "on_invoke": 2750
-                        },
-                        "name": "auth"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 385,
-                            "on_invoke": 3230
-                        },
-                        "name": "improve-convex-plugin"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 599,
-                            "on_invoke": 12315
-                        },
-                        "name": "quickstart"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 448,
-                            "on_invoke": 8614
-                        },
-                        "name": "convex-authz"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 414,
-                            "on_invoke": 3410
-                        },
-                        "name": "workflow"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 210,
-                            "on_invoke": 606
-                        },
-                        "name": "test"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 827,
-                            "on_invoke": 51645
-                        },
-                        "name": "design"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 214,
-                            "on_invoke": 578
-                        },
-                        "name": "seed"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 357,
-                            "on_invoke": 3414
-                        },
-                        "name": "add"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 350,
-                            "on_invoke": 1322
-                        },
-                        "name": "domains"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 232,
-                            "on_invoke": 583
-                        },
-                        "name": "env"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 298,
-                            "on_invoke": 1503
-                        },
-                        "name": "agent"
-                    }
-                ]
-            },
-            "last_updated": "2026-08-28T12:59:21-07:00",
-            "marketplace_entry": {
-                "author": {
-                    "name": "Convex",
-                    "url": "https://convex.dev"
-                },
-                "category": "database",
-                "description": "Official Convex plugin for Claude Code with bundled Convex skills, the convex-expert subagent for code-writing, a runtime-error monitor, and MCP access for backend development, schema design, real-time features, auth, file storage, scheduled jobs, and AI agents.",
-                "displayName": "Convex",
-                "homepage": "https://github.com/get-convex/convex-backend-skill",
-                "keywords": [
-                    "convex",
-                    "backend",
-                    "database",
-                    "realtime",
-                    "reactive",
-                    "websocket",
-                    "auth",
-                    "storage",
-                    "scheduler",
-                    "cron",
-                    "agent",
-                    "rag",
-                    "mobile",
-                    "typescript",
-                    "mcp"
-                ],
-                "name": "convex",
-                "source": {
-                    "sha": "6ca54f6e2e7582812187b8a5a4783fb4dff52692",
-                    "source": "url",
-                    "url": "https://github.com/get-convex/convex-backend-skill.git"
-                }
-            },
-            "plugin": "convex",
-            "sha": "6ca54f6e2e7582812187b8a5a4783fb4dff52692",
-            "source": "convex@claude-plugins-official",
-            "source_sha": "6ca54f6e2e7582812187b8a5a4783fb4dff52692",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 2469,
-                    "on_invoke": 43455
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 1774,
-                    "on_invoke": 32111
-                }
-            },
-            "unique_installs": 2530,
-            "version": "1.14.0"
         },
         "crowdsec@claude-plugins-official": {
             "components": {
@@ -18787,21 +18633,21 @@
                 "skills": [
                     {
                         "chars": {
-                            "always_on": 1007,
-                            "on_invoke": 6798
-                        },
-                        "name": "modern-web-guidance"
-                    },
-                    {
-                        "chars": {
                             "always_on": 896,
                             "on_invoke": 25345
                         },
                         "name": "chrome-extensions"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 895,
+                            "on_invoke": 7961
+                        },
+                        "name": "modern-web-guidance"
                     }
                 ]
             },
-            "last_updated": "2026-10-12T20:16:22Z",
+            "last_updated": "2026-11-30T14:54:45Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Google Chrome"
@@ -18811,27 +18657,18 @@
                 "homepage": "https://goo.gle/modern-web-guidance",
                 "name": "modern-web-guidance",
                 "source": {
-                    "sha": "b31dc0a43ff5d19bcf386a3476a216f3b39a6f55",
+                    "sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
                     "source": "url",
                     "url": "https://github.com/GoogleChrome/modern-web-guidance.git"
                 }
             },
             "plugin": "modern-web-guidance",
-            "sha": "b31dc0a43ff5d19bcf386a3476a216f3b39a6f55",
+            "sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
             "source": "modern-web-guidance@claude-plugins-official",
-            "source_sha": "b31dc0a43ff5d19bcf386a3476a216f3b39a6f55",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 751,
-                    "on_invoke": 12328
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 479,
-                    "on_invoke": 8774
-                }
-            },
+            "source_sha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+            "tokens": {},
             "unique_installs": 3801,
-            "version": "0.0.194"
+            "version": "1.0.3"
         },
         "monday-crm@claude-plugins-official": {
             "components": {
@@ -19142,67 +18979,62 @@
                 "commands": [],
                 "hooks": [],
                 "lspServers": [],
-                "mcpServers": [],
+                "mcpServers": [
+                    "neon"
+                ],
                 "skills": [
                     {
                         "chars": {
-                            "always_on": 1044,
-                            "on_invoke": 46779
-                        },
-                        "name": "neon-functions"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 815,
-                            "on_invoke": 31788
+                            "always_on": 999,
+                            "on_invoke": 36626
                         },
                         "name": "neon"
                     },
                     {
                         "chars": {
-                            "always_on": 817,
-                            "on_invoke": 13199
+                            "always_on": 887,
+                            "on_invoke": 23859
                         },
-                        "name": "neon-object-storage"
+                        "name": "neon-ai-gateway"
                     },
                     {
                         "chars": {
-                            "always_on": 599,
-                            "on_invoke": 15687
-                        },
-                        "name": "neon-postgres"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 579,
-                            "on_invoke": 9461
-                        },
-                        "name": "neon-postgres-egress-optimizer"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 549,
-                            "on_invoke": 12944
-                        },
-                        "name": "neon-postgres-branches"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 637,
-                            "on_invoke": 11604
+                            "always_on": 672,
+                            "on_invoke": 14858
                         },
                         "name": "neon-auth"
                     },
                     {
                         "chars": {
-                            "always_on": 803,
-                            "on_invoke": 19587
+                            "always_on": 1032,
+                            "on_invoke": 53678
                         },
-                        "name": "neon-ai-gateway"
+                        "name": "neon-functions"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 832,
+                            "on_invoke": 14075
+                        },
+                        "name": "neon-object-storage"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1020,
+                            "on_invoke": 19771
+                        },
+                        "name": "neon-postgres"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 614,
+                            "on_invoke": 15457
+                        },
+                        "name": "neon-realtime"
                     }
                 ]
             },
-            "last_updated": "2026-09-22T06:32:49-07:00",
+            "last_updated": "2026-11-30T19:52:49Z",
             "marketplace_entry": {
                 "category": "database",
                 "description": "Manage your Neon projects and databases with the neon-postgres agent skill and the Neon MCP Server.",
@@ -19211,27 +19043,18 @@
                 "source": {
                     "path": "plugins/neon-postgres",
                     "ref": "main",
-                    "sha": "827249744ed96416d799b68fb6bf033f4068b18a",
+                    "sha": "a41ede6bd5f3d90b7dfd963283675d386558bee7",
                     "source": "git-subdir",
                     "url": "https://github.com/neondatabase/agent-skills.git"
                 }
             },
             "plugin": "neon",
-            "sha": "827249744ed96416d799b68fb6bf033f4068b18a",
+            "sha": "a41ede6bd5f3d90b7dfd963283675d386558bee7",
             "source": "neon@claude-plugins-official",
-            "source_sha": "827249744ed96416d799b68fb6bf033f4068b18a",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 2119,
-                    "on_invoke": 59502
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 1530,
-                    "on_invoke": 43640
-                }
-            },
+            "source_sha": "a41ede6bd5f3d90b7dfd963283675d386558bee7",
+            "tokens": {},
             "unique_installs": 5186,
-            "version": "2.0.1"
+            "version": "3.0.11"
         },
         "netlify-skills@claude-plugins-official": {
             "components": {
@@ -28567,10 +28390,10 @@
                 "commands": [
                     {
                         "chars": {
-                            "always_on": 75,
-                            "on_invoke": 1145
+                            "always_on": 83,
+                            "on_invoke": 1083
                         },
-                        "name": "standup"
+                        "name": "channel-digest"
                     },
                     {
                         "chars": {
@@ -28581,17 +28404,17 @@
                     },
                     {
                         "chars": {
-                            "always_on": 83,
-                            "on_invoke": 1083
-                        },
-                        "name": "channel-digest"
-                    },
-                    {
-                        "chars": {
                             "always_on": 84,
                             "on_invoke": 930
                         },
                         "name": "find-discussions"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 75,
+                            "on_invoke": 1145
+                        },
+                        "name": "standup"
                     },
                     {
                         "chars": {
@@ -28609,97 +28432,88 @@
                 "skills": [
                     {
                         "chars": {
-                            "always_on": 273,
-                            "on_invoke": 8518
+                            "always_on": 521,
+                            "on_invoke": 19112
                         },
-                        "name": "slack-docs"
+                        "name": "block-kit"
                     },
                     {
                         "chars": {
-                            "always_on": 365,
-                            "on_invoke": 10488
-                        },
-                        "name": "slack-cli"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 386,
-                            "on_invoke": 5458
-                        },
-                        "name": "slack-search"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 373,
-                            "on_invoke": 4771
-                        },
-                        "name": "slack-messaging"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 487,
-                            "on_invoke": 8977
-                        },
-                        "name": "test-slack-app"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 357,
-                            "on_invoke": 13865
+                            "always_on": 459,
+                            "on_invoke": 18725
                         },
                         "name": "create-slack-app"
                     },
                     {
                         "chars": {
-                            "always_on": 499,
-                            "on_invoke": 12621
-                        },
-                        "name": "slack-api"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 417,
-                            "on_invoke": 16871
+                            "always_on": 615,
+                            "on_invoke": 22479
                         },
                         "name": "deploy-slack-app"
                     },
                     {
                         "chars": {
-                            "always_on": 521,
-                            "on_invoke": 18728
+                            "always_on": 499,
+                            "on_invoke": 14094
                         },
-                        "name": "block-kit"
+                        "name": "slack-api"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 422,
+                            "on_invoke": 13454
+                        },
+                        "name": "slack-cli"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 376,
+                            "on_invoke": 11170
+                        },
+                        "name": "slack-docs"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 373,
+                            "on_invoke": 4759
+                        },
+                        "name": "slack-messaging"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 386,
+                            "on_invoke": 5452
+                        },
+                        "name": "slack-search"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 592,
+                            "on_invoke": 12695
+                        },
+                        "name": "test-slack-app"
                     }
                 ]
             },
-            "last_updated": "2026-10-15T10:56:16-04:00",
+            "last_updated": "2026-12-02T00:48:37Z",
             "marketplace_entry": {
                 "category": "productivity",
                 "description": "Slack workspace integration. Search messages, access channels, read threads, and stay connected with your team's communications while coding. Find relevant discussions and context quickly.",
                 "homepage": "https://github.com/slackapi/slack-mcp-plugin/tree/main",
                 "name": "slack",
                 "source": {
-                    "sha": "ad6be88096678812c448b0279390b4d25bce0164",
+                    "sha": "6ea15dfc0ae807d72ee61e780ec99e1376d2b095",
                     "source": "url",
                     "url": "https://github.com/slackapi/slack-mcp-plugin.git"
                 }
             },
             "plugin": "slack",
-            "sha": "ad6be88096678812c448b0279390b4d25bce0164",
+            "sha": "6ea15dfc0ae807d72ee61e780ec99e1376d2b095",
             "source": "slack@claude-plugins-official",
-            "source_sha": "ad6be88096678812c448b0279390b4d25bce0164",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 1456,
-                    "on_invoke": 37989
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 993,
-                    "on_invoke": 27624
-                }
-            },
+            "source_sha": "6ea15dfc0ae807d72ee61e780ec99e1376d2b095",
+            "tokens": {},
             "unique_installs": 117724,
-            "version": "1.4.1"
+            "version": "1.9.0"
         },
         "snowflake-cortex-code@claude-plugins-official": {
             "components": {
