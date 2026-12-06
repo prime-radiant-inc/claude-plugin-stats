@@ -1,7 +1,7 @@
 {
-    "generated_at": "2026-12-05T07:25:19.416Z",
+    "generated_at": "2026-12-06T07:26:28.734Z",
     "installs_generated_at": "2026-12-04T06:00:24.652362+00:00",
-    "marketplace_sha": "0222014ee4c005916dd3662a736fa3d0409b89ab",
+    "marketplace_sha": "669039194fe272fe458c3c112cb6441b6dcc25a2",
     "models": [
         "claude-opus-4-7",
         "claude-sonnet-4-6"
@@ -6958,13 +6958,13 @@
                     {
                         "chars": {
                             "always_on": 402,
-                            "on_invoke": 10535
+                            "on_invoke": 10711
                         },
                         "name": "claude-automation-recommender"
                     }
                 ]
             },
-            "last_updated": "2026-05-28T07:59:33-05:00",
+            "last_updated": "2026-12-03T18:27:59Z",
             "marketplace_entry": {
                 "author": {
                     "email": "support@anthropic.com",
@@ -6979,19 +6979,10 @@
             "plugin": "claude-code-setup",
             "sha": null,
             "source": "claude-code-setup@claude-plugins-official",
-            "source_sha": "fc49e6815f5562bbfd692e65ab6a9b4d7edb0a5f",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 144,
-                    "on_invoke": 4082
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 92,
-                    "on_invoke": 2809
-                }
-            },
+            "source_sha": "7e7f47e4b274a3a732a9f69cdf6f8548d21e4685",
+            "tokens": {},
             "unique_installs": 229263,
-            "version": "1.0.0"
+            "version": "1.0.1"
         },
         "claude-md-management@claude-plugins-official": {
             "components": {
@@ -23950,13 +23941,13 @@
                     {
                         "chars": {
                             "always_on": 940,
-                            "on_invoke": 19267
+                            "on_invoke": 19272
                         },
                         "name": "project-artifact"
                     }
                 ]
             },
-            "last_updated": "2026-08-12T20:15:43-05:00",
+            "last_updated": "2026-12-03T18:27:59Z",
             "marketplace_entry": {
                 "author": {
                     "email": "support@anthropic.com",
@@ -23971,17 +23962,8 @@
             "plugin": "project-artifact",
             "sha": null,
             "source": "project-artifact@claude-plugins-official",
-            "source_sha": "4a3e6565eae08b14c5efcb842d87dee8ae99527f",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 315,
-                    "on_invoke": 6790
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 229,
-                    "on_invoke": 5118
-                }
-            },
+            "source_sha": "7e7f47e4b274a3a732a9f69cdf6f8548d21e4685",
+            "tokens": {},
             "unique_installs": 2237
         },
         "pydantic-ai@claude-plugins-official": {
