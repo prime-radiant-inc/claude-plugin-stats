@@ -1,7 +1,7 @@
 {
-    "generated_at": "2026-12-06T07:26:28.734Z",
+    "generated_at": "2026-12-08T07:25:49.084Z",
     "installs_generated_at": "2026-12-04T06:00:24.652362+00:00",
-    "marketplace_sha": "669039194fe272fe458c3c112cb6441b6dcc25a2",
+    "marketplace_sha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
     "models": [
         "claude-opus-4-7",
         "claude-sonnet-4-6"
@@ -3008,24 +3008,31 @@
                 "skills": [
                     {
                         "chars": {
-                            "always_on": 564,
-                            "on_invoke": 7613
-                        },
-                        "name": "aws-sdk-python-usage"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 1043,
-                            "on_invoke": 33228
+                            "always_on": 1030,
+                            "on_invoke": 35457
                         },
                         "name": "amazon-bedrock"
                     },
                     {
                         "chars": {
-                            "always_on": 1038,
-                            "on_invoke": 5875
+                            "always_on": 1043,
+                            "on_invoke": 32813
                         },
                         "name": "aws-ai-ml"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1039,
+                            "on_invoke": 10753
+                        },
+                        "name": "aws-amplify"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 959,
+                            "on_invoke": 67192
+                        },
+                        "name": "aws-app-monetization"
                     },
                     {
                         "chars": {
@@ -3036,17 +3043,10 @@
                     },
                     {
                         "chars": {
-                            "always_on": 945,
-                            "on_invoke": 10913
+                            "always_on": 533,
+                            "on_invoke": 8620
                         },
-                        "name": "aws-well-architected-review"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 307,
-                            "on_invoke": 8349
-                        },
-                        "name": "aws-sdk-js-v3-usage"
+                        "name": "aws-billing-and-cost-management"
                     },
                     {
                         "chars": {
@@ -3057,73 +3057,10 @@
                     },
                     {
                         "chars": {
-                            "always_on": 978,
-                            "on_invoke": 11367
+                            "always_on": 843,
+                            "on_invoke": 8593
                         },
-                        "name": "aws-messaging-and-streaming"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 291,
-                            "on_invoke": 7624
-                        },
-                        "name": "aws-secrets-manager"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 763,
-                            "on_invoke": 11855
-                        },
-                        "name": "launch-with-aws"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 802,
-                            "on_invoke": 6289
-                        },
-                        "name": "aws-deployment"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 968,
-                            "on_invoke": 5614
-                        },
-                        "name": "aws-containers"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 533,
-                            "on_invoke": 8481
-                        },
-                        "name": "aws-billing-and-cost-management"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 1044,
-                            "on_invoke": 21985
-                        },
-                        "name": "aws-storage"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 146,
-                            "on_invoke": 4873
-                        },
-                        "name": "aws-sdk-swift-usage"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 674,
-                            "on_invoke": 7180
-                        },
-                        "name": "aws-database"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 849,
-                            "on_invoke": 10632
-                        },
-                        "name": "aws-networking"
+                        "name": "aws-cdk-blocks"
                     },
                     {
                         "chars": {
@@ -3141,49 +3078,140 @@
                     },
                     {
                         "chars": {
-                            "always_on": 744,
-                            "on_invoke": 9054
+                            "always_on": 968,
+                            "on_invoke": 5614
                         },
-                        "name": "aws-serverless"
+                        "name": "aws-containers"
                     },
                     {
                         "chars": {
-                            "always_on": 478,
-                            "on_invoke": 6327
+                            "always_on": 674,
+                            "on_invoke": 7180
                         },
-                        "name": "signing-in-to-aws"
+                        "name": "aws-database"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 802,
+                            "on_invoke": 6289
+                        },
+                        "name": "aws-deployment"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 798,
+                            "on_invoke": 11199
+                        },
+                        "name": "aws-emulator"
                     },
                     {
                         "chars": {
                             "always_on": 1009,
-                            "on_invoke": 5804
+                            "on_invoke": 6280
                         },
                         "name": "aws-iam"
                     },
                     {
                         "chars": {
-                            "always_on": 1048,
-                            "on_invoke": 27707
+                            "always_on": 1029,
+                            "on_invoke": 3956
+                        },
+                        "name": "aws-investigation"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 978,
+                            "on_invoke": 11367
+                        },
+                        "name": "aws-messaging-and-streaming"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 849,
+                            "on_invoke": 10632
+                        },
+                        "name": "aws-networking"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1050,
+                            "on_invoke": 49848
                         },
                         "name": "aws-observability"
                     },
                     {
                         "chars": {
-                            "always_on": 548,
-                            "on_invoke": 4262
+                            "always_on": 307,
+                            "on_invoke": 8349
                         },
-                        "name": "aws-blocks"
+                        "name": "aws-sdk-js-v3-usage"
                     },
                     {
                         "chars": {
-                            "always_on": 734,
-                            "on_invoke": 12892
+                            "always_on": 564,
+                            "on_invoke": 7613
+                        },
+                        "name": "aws-sdk-python-usage"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 146,
+                            "on_invoke": 4873
+                        },
+                        "name": "aws-sdk-swift-usage"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 291,
+                            "on_invoke": 8100
+                        },
+                        "name": "aws-secrets-manager"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 999,
+                            "on_invoke": 15289
                         },
                         "name": "aws-security"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1008,
+                            "on_invoke": 38013
+                        },
+                        "name": "aws-serverless"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1044,
+                            "on_invoke": 22246
+                        },
+                        "name": "aws-storage"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1035,
+                            "on_invoke": 33657
+                        },
+                        "name": "aws-well-architected-review"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 763,
+                            "on_invoke": 12912
+                        },
+                        "name": "launch-with-aws"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 795,
+                            "on_invoke": 11604
+                        },
+                        "name": "signing-in-to-aws"
                     }
                 ]
             },
-            "last_updated": "2026-10-02T07:27:20Z",
+            "last_updated": "2026-12-07T18:08:06Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Amazon Web Services"
@@ -3195,27 +3223,18 @@
                 "source": {
                     "path": "plugins/aws-core",
                     "ref": "main",
-                    "sha": "34b3eccfd8b619ea0cb4ba04a9be9dfefebd94e7",
+                    "sha": "720ff5bd032e9278bf8e786d8c80afea182f13cd",
                     "source": "git-subdir",
                     "url": "https://github.com/aws/agent-toolkit-for-aws.git"
                 }
             },
             "plugin": "aws-core",
-            "sha": "34b3eccfd8b619ea0cb4ba04a9be9dfefebd94e7",
+            "sha": "720ff5bd032e9278bf8e786d8c80afea182f13cd",
             "source": "aws-core@claude-plugins-official",
-            "source_sha": "34b3eccfd8b619ea0cb4ba04a9be9dfefebd94e7",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 7063,
-                    "on_invoke": 100752
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 4617,
-                    "on_invoke": 70546
-                }
-            },
+            "source_sha": "720ff5bd032e9278bf8e786d8c80afea182f13cd",
+            "tokens": {},
             "unique_installs": 13979,
-            "version": "1.1.0"
+            "version": "1.4.0"
         },
         "aws-data-analytics@claude-plugins-official": {
             "components": {
@@ -3475,7 +3494,7 @@
                     {
                         "chars": {
                             "always_on": 219,
-                            "on_invoke": 75976
+                            "on_invoke": 77459
                         },
                         "name": "llm2bedrock-code-rewriter"
                     },
@@ -3489,14 +3508,14 @@
                     {
                         "chars": {
                             "always_on": 263,
-                            "on_invoke": 74649
+                            "on_invoke": 75123
                         },
                         "name": "llm2bedrock-prompt-evaluator"
                     },
                     {
                         "chars": {
                             "always_on": 247,
-                            "on_invoke": 80553
+                            "on_invoke": 81699
                         },
                         "name": "llm2bedrock-report-generator"
                     }
@@ -3524,35 +3543,42 @@
                     {
                         "chars": {
                             "always_on": 1050,
-                            "on_invoke": 18977
+                            "on_invoke": 19519
                         },
                         "name": "agent-advisor"
                     },
                     {
                         "chars": {
-                            "always_on": 1052,
-                            "on_invoke": 15388
+                            "always_on": 1065,
+                            "on_invoke": 16342
                         },
                         "name": "architect-for-startups"
                     },
                     {
                         "chars": {
                             "always_on": 941,
-                            "on_invoke": 23097
+                            "on_invoke": 24721
                         },
                         "name": "azure-to-aws"
                     },
                     {
                         "chars": {
-                            "always_on": 1054,
-                            "on_invoke": 16860
+                            "always_on": 1072,
+                            "on_invoke": 18534
                         },
                         "name": "bedrock-migration-assessment"
                     },
                     {
                         "chars": {
+                            "always_on": 559,
+                            "on_invoke": 43169
+                        },
+                        "name": "bedrock-model-access-for-startups"
+                    },
+                    {
+                        "chars": {
                             "always_on": 1051,
-                            "on_invoke": 34165
+                            "on_invoke": 34182
                         },
                         "name": "claude-apps-to-bedrock"
                     },
@@ -3573,14 +3599,14 @@
                     {
                         "chars": {
                             "always_on": 751,
-                            "on_invoke": 56953
+                            "on_invoke": 59487
                         },
                         "name": "gcp-to-aws"
                     },
                     {
                         "chars": {
                             "always_on": 1057,
-                            "on_invoke": 32314
+                            "on_invoke": 34819
                         },
                         "name": "heroku-to-aws"
                     },
@@ -3593,8 +3619,8 @@
                     },
                     {
                         "chars": {
-                            "always_on": 989,
-                            "on_invoke": 109461
+                            "always_on": 1045,
+                            "on_invoke": 14977
                         },
                         "name": "llm-to-bedrock"
                     },
@@ -3607,8 +3633,8 @@
                     },
                     {
                         "chars": {
-                            "always_on": 1040,
-                            "on_invoke": 38182
+                            "always_on": 1058,
+                            "on_invoke": 38095
                         },
                         "name": "operate-on-aws"
                     },
@@ -3629,7 +3655,7 @@
                     {
                         "chars": {
                             "always_on": 510,
-                            "on_invoke": 9856
+                            "on_invoke": 10433
                         },
                         "name": "render-to-aws"
                     },
@@ -3642,21 +3668,21 @@
                     },
                     {
                         "chars": {
-                            "always_on": 1024,
-                            "on_invoke": 25194
+                            "always_on": 1069,
+                            "on_invoke": 26301
                         },
                         "name": "start-building-for-startups"
                     },
                     {
                         "chars": {
                             "always_on": 549,
-                            "on_invoke": 14014
+                            "on_invoke": 14380
                         },
                         "name": "tf-best-practices"
                     }
                 ]
             },
-            "last_updated": "2026-12-01T20:56:16Z",
+            "last_updated": "2026-12-07T18:08:06Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Amazon Web Services"
@@ -3668,18 +3694,18 @@
                 "source": {
                     "path": "plugins/aws-startup-advisor",
                     "ref": "main",
-                    "sha": "ac9c3f9e6636f5eb0dcc9611eaae248b0db47fc6",
+                    "sha": "720ff5bd032e9278bf8e786d8c80afea182f13cd",
                     "source": "git-subdir",
                     "url": "https://github.com/aws/agent-toolkit-for-aws.git"
                 }
             },
             "plugin": "aws-startup-advisor",
-            "sha": "ac9c3f9e6636f5eb0dcc9611eaae248b0db47fc6",
+            "sha": "720ff5bd032e9278bf8e786d8c80afea182f13cd",
             "source": "aws-startup-advisor@claude-plugins-official",
-            "source_sha": "ac9c3f9e6636f5eb0dcc9611eaae248b0db47fc6",
+            "source_sha": "720ff5bd032e9278bf8e786d8c80afea182f13cd",
             "tokens": {},
             "unique_installs": 1664,
-            "version": "2.2.0"
+            "version": "2.3.0"
         },
         "aws-transform@claude-plugins-official": {
             "components": {
@@ -27709,7 +27735,7 @@
                 "mcpServers": [],
                 "skills": []
             },
-            "last_updated": "2026-12-05T00:13:01Z",
+            "last_updated": "2026-12-07T18:07:04Z",
             "marketplace_entry": {
                 "author": {
                     "email": "support@anthropic.com",
@@ -27725,7 +27751,7 @@
             "plugin": "security-guidance",
             "sha": null,
             "source": "security-guidance@claude-plugins-official",
-            "source_sha": "0222014ee4c005916dd3662a736fa3d0409b89ab",
+            "source_sha": "47b2221ef66c75c7595190e2271160123894f268",
             "tokens": {},
             "unique_installs": 275067,
             "version": "2.0.23"
