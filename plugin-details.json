@@ -1,7 +1,7 @@
 {
-    "generated_at": "2026-12-09T08:47:06.426Z",
+    "generated_at": "2026-12-10T07:24:49.651Z",
     "installs_generated_at": "2026-12-04T06:00:24.652362+00:00",
-    "marketplace_sha": "97d48671a0c2549d39b604f82d76fbd4e73e9d6a",
+    "marketplace_sha": "4e594c24ccc40b701c7e2966896132f353cb8503",
     "models": [
         "claude-opus-4-7",
         "claude-sonnet-4-6"
@@ -27735,7 +27735,7 @@
                 "mcpServers": [],
                 "skills": []
             },
-            "last_updated": "2026-12-08T23:11:20Z",
+            "last_updated": "2026-12-09T23:23:02Z",
             "marketplace_entry": {
                 "author": {
                     "email": "support@anthropic.com",
@@ -27751,7 +27751,7 @@
             "plugin": "security-guidance",
             "sha": null,
             "source": "security-guidance@claude-plugins-official",
-            "source_sha": "97d48671a0c2549d39b604f82d76fbd4e73e9d6a",
+            "source_sha": "4e594c24ccc40b701c7e2966896132f353cb8503",
             "tokens": {},
             "unique_installs": 275067,
             "version": "2.0.23"
