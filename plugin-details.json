@@ -1,7 +1,7 @@
 {
-    "generated_at": "2026-12-11T07:24:38.602Z",
+    "generated_at": "2026-12-12T07:24:45.284Z",
     "installs_generated_at": "2026-12-11T06:00:25.944741+00:00",
-    "marketplace_sha": "60e6c443233dcc096fe1b0f571d009689815ad92",
+    "marketplace_sha": "c976f697a0dd0ea98e9836908c6954f490674239",
     "models": [
         "claude-opus-4-7",
         "claude-sonnet-4-6"
@@ -5592,10 +5592,9 @@
                 "name": "carta-cap-table",
                 "source": {
                     "path": "plugins/carta-cap-table",
-                    "ref": "main",
-                    "sha": "ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc",
+                    "sha": "2c1b71dc7b009a2f02cf632f3287c8bb2f3b2abd",
                     "source": "git-subdir",
-                    "url": "https://github.com/carta/plugins.git"
+                    "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-cap-table",
@@ -5822,10 +5821,9 @@
                 "name": "carta-crm",
                 "source": {
                     "path": "plugins/carta-crm",
-                    "ref": "main",
-                    "sha": "ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc",
+                    "sha": "2c1b71dc7b009a2f02cf632f3287c8bb2f3b2abd",
                     "source": "git-subdir",
-                    "url": "https://github.com/carta/plugins.git"
+                    "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-crm",
@@ -6025,10 +6023,9 @@
                 "name": "carta-investors",
                 "source": {
                     "path": "plugins/carta-investors",
-                    "ref": "main",
-                    "sha": "ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc",
+                    "sha": "2c1b71dc7b009a2f02cf632f3287c8bb2f3b2abd",
                     "source": "git-subdir",
-                    "url": "https://github.com/carta/plugins.git"
+                    "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-investors",
@@ -27735,7 +27732,7 @@
                 "mcpServers": [],
                 "skills": []
             },
-            "last_updated": "2026-12-10T23:39:45Z",
+            "last_updated": "2026-12-11T16:27:58Z",
             "marketplace_entry": {
                 "author": {
                     "email": "support@anthropic.com",
@@ -27746,15 +27743,15 @@
                 "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance",
                 "name": "security-guidance",
                 "source": "./plugins/security-guidance",
-                "version": "2.0.24"
+                "version": "2.0.25"
             },
             "plugin": "security-guidance",
             "sha": null,
             "source": "security-guidance@claude-plugins-official",
-            "source_sha": "2129cb698e2d84db817eeb381d24d0c770a4d7fd",
+            "source_sha": "c976f697a0dd0ea98e9836908c6954f490674239",
             "tokens": {},
             "unique_installs": 275711,
-            "version": "2.0.24"
+            "version": "2.0.25"
         },
         "semgrep@claude-plugins-official": {
             "components": {
