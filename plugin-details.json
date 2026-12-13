@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-12T07:24:45.284Z",
+    "generated_at": "2026-12-13T07:24:46.705Z",
     "installs_generated_at": "2026-12-11T06:00:25.944741+00:00",
     "marketplace_sha": "c976f697a0dd0ea98e9836908c6954f490674239",
     "models": [
@@ -5423,165 +5423,216 @@
             "components": {
                 "agents": [],
                 "commands": [],
-                "hooks": [
-                    "SessionStart",
-                    "PreToolUse",
-                    "UserPromptSubmit",
-                    "PostToolUse"
-                ],
+                "hooks": [],
                 "lspServers": [],
                 "mcpServers": [],
                 "skills": [
                     {
                         "chars": {
-                            "always_on": 976,
-                            "on_invoke": 26355
+                            "always_on": 972,
+                            "on_invoke": 10781
                         },
-                        "name": "carta-issuance"
+                        "name": "carta-boardroom"
                     },
                     {
                         "chars": {
-                            "always_on": 834,
-                            "on_invoke": 5728
+                            "always_on": 1422,
+                            "on_invoke": 13499
                         },
-                        "name": "carta-round-history"
+                        "name": "carta-cap-table"
                     },
                     {
                         "chars": {
-                            "always_on": 443,
-                            "on_invoke": 8238
-                        },
-                        "name": "carta-interaction-reference-core"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 698,
-                            "on_invoke": 6187
-                        },
-                        "name": "carta-witness-signatures"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 948,
-                            "on_invoke": 67373
-                        },
-                        "name": "carta-compensation-benchmarks"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 903,
-                            "on_invoke": 7066
-                        },
-                        "name": "carta-portfolio-alerts"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 353,
-                            "on_invoke": 6204
-                        },
-                        "name": "carta-reporting-excel"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 866,
-                            "on_invoke": 35494
-                        },
-                        "name": "carta-compensation-rolematcher"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 728,
-                            "on_invoke": 32201
+                            "always_on": 691,
+                            "on_invoke": 41699
                         },
                         "name": "carta-captable-home-build"
                     },
                     {
                         "chars": {
-                            "always_on": 560,
-                            "on_invoke": 35111
+                            "always_on": 910,
+                            "on_invoke": 10355
                         },
-                        "name": "carta-interaction-reference"
+                        "name": "carta-company-users"
                     },
                     {
                         "chars": {
-                            "always_on": 815,
-                            "on_invoke": 7141
-                        },
-                        "name": "carta-market-benchmarks"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 278,
-                            "on_invoke": 4588
-                        },
-                        "name": "carta-hmrc-limits"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 868,
-                            "on_invoke": 6741
-                        },
-                        "name": "carta-waterfall-scenarios"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 388,
-                            "on_invoke": 11190
-                        },
-                        "name": "carta-reporting-markdown"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 725,
-                            "on_invoke": 6834
-                        },
-                        "name": "carta-valuation-history"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 1381,
-                            "on_invoke": 2991
-                        },
-                        "name": "carta-discover-commands"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 924,
-                            "on_invoke": 6196
-                        },
-                        "name": "carta-conversion-calculator"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 970,
-                            "on_invoke": 48360
-                        },
-                        "name": "carta-compensation-scorecard"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 1037,
-                            "on_invoke": 66601
+                            "always_on": 986,
+                            "on_invoke": 95365
                         },
                         "name": "carta-compensation-app"
                     },
                     {
                         "chars": {
-                            "always_on": 1037,
-                            "on_invoke": 11425
+                            "always_on": 1002,
+                            "on_invoke": 74365
+                        },
+                        "name": "carta-compensation-benchmarks"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1050,
+                            "on_invoke": 36630
+                        },
+                        "name": "carta-compensation-rolematcher"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 954,
+                            "on_invoke": 57054
+                        },
+                        "name": "carta-compensation-scorecard"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 822,
+                            "on_invoke": 7267
+                        },
+                        "name": "carta-conversion-calculator"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1492,
+                            "on_invoke": 12140
+                        },
+                        "name": "carta-equity-plans"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 706,
+                            "on_invoke": 12604
+                        },
+                        "name": "carta-field-definitions"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1396,
+                            "on_invoke": 12998
                         },
                         "name": "carta-grant-vesting"
                     },
                     {
                         "chars": {
-                            "always_on": 813,
-                            "on_invoke": 43607
+                            "always_on": 329,
+                            "on_invoke": 5697
+                        },
+                        "name": "carta-hmrc-limits"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1294,
+                            "on_invoke": 17683
+                        },
+                        "name": "carta-issuance"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 2573,
+                            "on_invoke": 37361
+                        },
+                        "name": "carta-manage-securities"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1117,
+                            "on_invoke": 9301
+                        },
+                        "name": "carta-market-benchmarks"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1291,
+                            "on_invoke": 11765
+                        },
+                        "name": "carta-portfolio-alerts"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 736,
+                            "on_invoke": 6235
+                        },
+                        "name": "carta-register-of-allotments"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1594,
+                            "on_invoke": 95509
                         },
                         "name": "carta-reporting"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 381,
+                            "on_invoke": 13417
+                        },
+                        "name": "carta-reporting-excel"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 449,
+                            "on_invoke": 14107
+                        },
+                        "name": "carta-reporting-markdown"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1002,
+                            "on_invoke": 7804
+                        },
+                        "name": "carta-round-history"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1600,
+                            "on_invoke": 12696
+                        },
+                        "name": "carta-share-classes"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 577,
+                            "on_invoke": 4905
+                        },
+                        "name": "carta-start"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 864,
+                            "on_invoke": 11037
+                        },
+                        "name": "carta-stock-comp-expense"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 906,
+                            "on_invoke": 52464
+                        },
+                        "name": "carta-terminate-stakeholder"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1100,
+                            "on_invoke": 9843
+                        },
+                        "name": "carta-valuation-history"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1513,
+                            "on_invoke": 16555
+                        },
+                        "name": "carta-vesting"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1149,
+                            "on_invoke": 8887
+                        },
+                        "name": "carta-witness-signatures"
                     }
                 ]
             },
-            "last_updated": "2026-10-10T15:11:48Z",
+            "last_updated": "2026-12-12T01:02:57Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Carta Engineering"
@@ -5592,109 +5643,33 @@
                 "name": "carta-cap-table",
                 "source": {
                     "path": "plugins/carta-cap-table",
-                    "sha": "2c1b71dc7b009a2f02cf632f3287c8bb2f3b2abd",
+                    "sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-cap-table",
-            "sha": "ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc",
+            "sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
             "source": "carta-cap-table@claude-plugins-official",
-            "source_sha": "ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 5657,
-                    "on_invoke": 167239
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 3894,
-                    "on_invoke": 122918
-                }
-            },
+            "source_sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
+            "tokens": {},
             "unique_installs": 719,
-            "version": "6.96.0"
+            "version": "6.133.13"
         },
         "carta-crm@claude-plugins-official": {
             "components": {
                 "agents": [],
                 "commands": [],
-                "hooks": [
-                    "SessionStart",
-                    "UserPromptSubmit",
-                    "PreToolUse"
-                ],
+                "hooks": [],
                 "lspServers": [],
                 "mcpServers": [],
                 "skills": [
-                    {
-                        "chars": {
-                            "always_on": 467,
-                            "on_invoke": 2177
-                        },
-                        "name": "update-investor"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 484,
-                            "on_invoke": 3014
-                        },
-                        "name": "update-deal"
-                    },
                     {
                         "chars": {
                             "always_on": 341,
                             "on_invoke": 1796
                         },
                         "name": "add-company"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 537,
-                            "on_invoke": 4219
-                        },
-                        "name": "search-fundraisings"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 366,
-                            "on_invoke": 1521
-                        },
-                        "name": "update-note"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 662,
-                            "on_invoke": 15654
-                        },
-                        "name": "tutorial"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 392,
-                            "on_invoke": 2113
-                        },
-                        "name": "add-fundraising"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 520,
-                            "on_invoke": 27511
-                        },
-                        "name": "get-angles"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 529,
-                            "on_invoke": 4545
-                        },
-                        "name": "search-companies"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 464,
-                            "on_invoke": 2646
-                        },
-                        "name": "update-contact"
                     },
                     {
                         "chars": {
@@ -5705,13 +5680,6 @@
                     },
                     {
                         "chars": {
-                            "always_on": 656,
-                            "on_invoke": 6955
-                        },
-                        "name": "deal-flow-analytics"
-                    },
-                    {
-                        "chars": {
                             "always_on": 329,
                             "on_invoke": 2843
                         },
@@ -5719,31 +5687,17 @@
                     },
                     {
                         "chars": {
-                            "always_on": 792,
-                            "on_invoke": 8505
+                            "always_on": 392,
+                            "on_invoke": 2113
                         },
-                        "name": "home"
+                        "name": "add-fundraising"
                     },
                     {
                         "chars": {
-                            "always_on": 337,
-                            "on_invoke": 1979
+                            "always_on": 380,
+                            "on_invoke": 1764
                         },
-                        "name": "search-notes"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 776,
-                            "on_invoke": 8848
-                        },
-                        "name": "carta-crm-home-build"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 528,
-                            "on_invoke": 2962
-                        },
-                        "name": "enrich-company"
+                        "name": "add-investor"
                     },
                     {
                         "chars": {
@@ -5754,10 +5708,52 @@
                     },
                     {
                         "chars": {
-                            "always_on": 454,
-                            "on_invoke": 2241
+                            "always_on": 676,
+                            "on_invoke": 7177
                         },
-                        "name": "update-company"
+                        "name": "adviser-tracker"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 780,
+                            "on_invoke": 8989
+                        },
+                        "name": "carta-crm-home-build"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 891,
+                            "on_invoke": 8359
+                        },
+                        "name": "crm-home"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 876,
+                            "on_invoke": 7138
+                        },
+                        "name": "deal-flow-analytics"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 528,
+                            "on_invoke": 2962
+                        },
+                        "name": "enrich-company"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1017,
+                            "on_invoke": 11598
+                        },
+                        "name": "fund-closings"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 838,
+                            "on_invoke": 10017
+                        },
+                        "name": "get-angles"
                     },
                     {
                         "chars": {
@@ -5768,31 +5764,80 @@
                     },
                     {
                         "chars": {
-                            "always_on": 338,
-                            "on_invoke": 3308
+                            "always_on": 529,
+                            "on_invoke": 5274
                         },
-                        "name": "search-reports"
+                        "name": "search-companies"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 677,
+                            "on_invoke": 5152
+                        },
+                        "name": "search-contacts"
                     },
                     {
                         "chars": {
                             "always_on": 470,
-                            "on_invoke": 3280
+                            "on_invoke": 4005
                         },
                         "name": "search-deals"
                     },
                     {
                         "chars": {
+                            "always_on": 537,
+                            "on_invoke": 4951
+                        },
+                        "name": "search-fundraisings"
+                    },
+                    {
+                        "chars": {
                             "always_on": 514,
-                            "on_invoke": 3974
+                            "on_invoke": 4703
                         },
                         "name": "search-investors"
                     },
                     {
                         "chars": {
-                            "always_on": 538,
-                            "on_invoke": 4424
+                            "always_on": 337,
+                            "on_invoke": 2704
                         },
-                        "name": "search-contacts"
+                        "name": "search-notes"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 338,
+                            "on_invoke": 4035
+                        },
+                        "name": "search-reports"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 670,
+                            "on_invoke": 15656
+                        },
+                        "name": "tutorial"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 454,
+                            "on_invoke": 2241
+                        },
+                        "name": "update-company"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 464,
+                            "on_invoke": 2646
+                        },
+                        "name": "update-contact"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 484,
+                            "on_invoke": 3014
+                        },
+                        "name": "update-deal"
                     },
                     {
                         "chars": {
@@ -5803,14 +5848,21 @@
                     },
                     {
                         "chars": {
-                            "always_on": 380,
-                            "on_invoke": 1764
+                            "always_on": 467,
+                            "on_invoke": 2177
                         },
-                        "name": "add-investor"
+                        "name": "update-investor"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 366,
+                            "on_invoke": 1521
+                        },
+                        "name": "update-note"
                     }
                 ]
             },
-            "last_updated": "2026-10-10T15:11:48Z",
+            "last_updated": "2026-12-12T01:02:57Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Carta Engineering"
@@ -5821,198 +5873,327 @@
                 "name": "carta-crm",
                 "source": {
                     "path": "plugins/carta-crm",
-                    "sha": "2c1b71dc7b009a2f02cf632f3287c8bb2f3b2abd",
+                    "sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-crm",
-            "sha": "ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc",
+            "sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
             "source": "carta-crm@claude-plugins-official",
-            "source_sha": "ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 4196,
-                    "on_invoke": 56378
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 3201,
-                    "on_invoke": 43241
-                }
-            },
+            "source_sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
+            "tokens": {},
             "unique_installs": 599,
-            "version": "1.15.0"
+            "version": "1.21.2"
         },
         "carta-investors@claude-plugins-official": {
             "components": {
                 "agents": [],
-                "commands": [],
+                "commands": [
+                    {
+                        "chars": {
+                            "always_on": 197,
+                            "on_invoke": 531
+                        },
+                        "name": "portco-financials-and-kpis-review"
+                    }
+                ],
                 "hooks": [
-                    "SessionStart",
-                    "PreToolUse",
-                    "UserPromptSubmit",
-                    "PostToolUse"
+                    "PreToolUse"
                 ],
                 "lspServers": [],
                 "mcpServers": [],
                 "skills": [
                     {
                         "chars": {
-                            "always_on": 175,
-                            "on_invoke": 8510
+                            "always_on": 802,
+                            "on_invoke": 42791
                         },
-                        "name": "carta-download-tearsheet"
+                        "name": "carta-agm-deck-builder"
                     },
                     {
                         "chars": {
-                            "always_on": 953,
-                            "on_invoke": 49116
+                            "always_on": 1023,
+                            "on_invoke": 7554
                         },
-                        "name": "carta-home-build"
+                        "name": "carta-audit"
                     },
                     {
                         "chars": {
-                            "always_on": 543,
-                            "on_invoke": 13724
+                            "always_on": 819,
+                            "on_invoke": 41792
+                        },
+                        "name": "carta-audit-download"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 868,
+                            "on_invoke": 11800
+                        },
+                        "name": "carta-audit-home"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 664,
+                            "on_invoke": 5322
+                        },
+                        "name": "carta-audit-readiness"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1051,
+                            "on_invoke": 24610
+                        },
+                        "name": "carta-audit-upload"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 592,
+                            "on_invoke": 6611
+                        },
+                        "name": "carta-audit-whats-new"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 783,
+                            "on_invoke": 24617
                         },
                         "name": "carta-brand-extraction"
                     },
                     {
                         "chars": {
-                            "always_on": 985,
-                            "on_invoke": 40193
+                            "always_on": 986,
+                            "on_invoke": 18216
                         },
-                        "name": "carta-portfolio-analytics-app"
+                        "name": "carta-closings-companion"
                     },
                     {
                         "chars": {
-                            "always_on": 842,
-                            "on_invoke": 34551
+                            "always_on": 1023,
+                            "on_invoke": 34111
                         },
-                        "name": "carta-workhub-build"
+                        "name": "carta-co-investors"
                     },
                     {
                         "chars": {
-                            "always_on": 817,
-                            "on_invoke": 16534
+                            "always_on": 984,
+                            "on_invoke": 43133
+                        },
+                        "name": "carta-consolidating-financial-reports"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 934,
+                            "on_invoke": 46346
+                        },
+                        "name": "carta-credit-card-reconciliation"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1042,
+                            "on_invoke": 29666
+                        },
+                        "name": "carta-data-collection"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1038,
+                            "on_invoke": 18860
+                        },
+                        "name": "carta-download-firm-document"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1055,
+                            "on_invoke": 39166
+                        },
+                        "name": "carta-explore-data"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 980,
+                            "on_invoke": 86344
+                        },
+                        "name": "carta-form-adv"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1030,
+                            "on_invoke": 17439
+                        },
+                        "name": "carta-fund-admin-requests"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1000,
+                            "on_invoke": 41877
+                        },
+                        "name": "carta-fund-forecasting"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 954,
+                            "on_invoke": 58920
+                        },
+                        "name": "carta-fund-modeling"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 969,
+                            "on_invoke": 15372
+                        },
+                        "name": "carta-fund-performance"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 884,
+                            "on_invoke": 61964
+                        },
+                        "name": "carta-home-build"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1058,
+                            "on_invoke": 70438
+                        },
+                        "name": "carta-investment-companion"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 474,
+                            "on_invoke": 1141
+                        },
+                        "name": "carta-kyc-fill-form"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 461,
+                            "on_invoke": 44262
+                        },
+                        "name": "carta-loan-dashboard"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 284,
+                            "on_invoke": 11683
+                        },
+                        "name": "carta-lp-dashboard"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 957,
+                            "on_invoke": 49148
+                        },
+                        "name": "carta-lp-summary"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 935,
+                            "on_invoke": 60599
+                        },
+                        "name": "carta-lpa-audit"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1024,
+                            "on_invoke": 43514
+                        },
+                        "name": "carta-manco"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1013,
+                            "on_invoke": 29746
                         },
                         "name": "carta-manco-reporting"
                     },
                     {
                         "chars": {
                             "always_on": 1053,
-                            "on_invoke": 30973
+                            "on_invoke": 9380
                         },
-                        "name": "carta-explore-data"
+                        "name": "carta-nda-dashboard"
                     },
                     {
                         "chars": {
-                            "always_on": 1056,
-                            "on_invoke": 47463
+                            "always_on": 956,
+                            "on_invoke": 23844
                         },
-                        "name": "carta-fund-modeling"
+                        "name": "carta-partner-rollforward"
                     },
                     {
                         "chars": {
-                            "always_on": 945,
-                            "on_invoke": 3404
+                            "always_on": 879,
+                            "on_invoke": 17806
                         },
-                        "name": "carta-fund-performance"
+                        "name": "carta-portco-financials-and-kpis"
                     },
                     {
                         "chars": {
-                            "always_on": 485,
-                            "on_invoke": 44839
+                            "always_on": 966,
+                            "on_invoke": 46350
                         },
-                        "name": "carta-spa-audit"
+                        "name": "carta-portfolio-analytics-app"
                     },
                     {
                         "chars": {
-                            "always_on": 1053,
-                            "on_invoke": 17270
+                            "always_on": 919,
+                            "on_invoke": 26417
                         },
-                        "name": "carta-data-collection"
+                        "name": "carta-portfolio-ownership"
                     },
                     {
                         "chars": {
-                            "always_on": 461,
-                            "on_invoke": 41253
-                        },
-                        "name": "carta-loan-dashboard"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 1047,
-                            "on_invoke": 39579
-                        },
-                        "name": "carta-manco"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 826,
-                            "on_invoke": 9237
-                        },
-                        "name": "carta-fund-admin-requests"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 993,
-                            "on_invoke": 95337
+                            "always_on": 1052,
+                            "on_invoke": 88121
                         },
                         "name": "carta-portfolio-valuations"
                     },
                     {
                         "chars": {
-                            "always_on": 669,
-                            "on_invoke": 39120
+                            "always_on": 909,
+                            "on_invoke": 9876
                         },
-                        "name": "carta-agm-deck-builder"
+                        "name": "carta-round-benchmarks"
                     },
                     {
                         "chars": {
-                            "always_on": 858,
-                            "on_invoke": 32781
+                            "always_on": 468,
+                            "on_invoke": 34092
                         },
-                        "name": "carta-portfolio-analytics-routing"
+                        "name": "carta-soi"
                     },
                     {
                         "chars": {
-                            "always_on": 1061,
-                            "on_invoke": 38464
+                            "always_on": 667,
+                            "on_invoke": 33142
                         },
-                        "name": "carta-fund-forecasting"
+                        "name": "carta-spa-audit"
                     },
                     {
                         "chars": {
-                            "always_on": 475,
-                            "on_invoke": 22936
+                            "always_on": 1042,
+                            "on_invoke": 19273
+                        },
+                        "name": "carta-upload-firm-document"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 1030,
+                            "on_invoke": 32787
                         },
                         "name": "carta-waterfall-modeling"
                     },
                     {
                         "chars": {
-                            "always_on": 1071,
-                            "on_invoke": 37079
+                            "always_on": 1038,
+                            "on_invoke": 7435
                         },
-                        "name": "carta-consolidating-financial-reports"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 525,
-                            "on_invoke": 48048
-                        },
-                        "name": "carta-co-investors"
-                    },
-                    {
-                        "chars": {
-                            "always_on": 554,
-                            "on_invoke": 8916
-                        },
-                        "name": "carta-compliance-routing"
+                        "name": "carta-workhub-build"
                     }
                 ]
             },
-            "last_updated": "2026-10-10T15:11:48Z",
+            "last_updated": "2026-12-12T01:02:57Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Carta Engineering"
@@ -6023,27 +6204,18 @@
                 "name": "carta-investors",
                 "source": {
                     "path": "plugins/carta-investors",
-                    "sha": "2c1b71dc7b009a2f02cf632f3287c8bb2f3b2abd",
+                    "sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-investors",
-            "sha": "ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc",
+            "sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
             "source": "carta-investors@claude-plugins-official",
-            "source_sha": "ea7fe1d4db0f0f273799ec4b40070c3c6b00fdcc",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 6538,
-                    "on_invoke": 282593
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 4375,
-                    "on_invoke": 203268
-                }
-            },
+            "source_sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
+            "tokens": {},
             "unique_installs": 700,
-            "version": "6.71.0"
+            "version": "7.106.9"
         },
         "catalyst-by-zoho@claude-plugins-official": {
             "components": {
