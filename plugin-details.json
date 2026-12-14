@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-13T07:24:46.705Z",
+    "generated_at": "2026-12-14T07:24:49.531Z",
     "installs_generated_at": "2026-12-11T06:00:25.944741+00:00",
     "marketplace_sha": "c976f697a0dd0ea98e9836908c6954f490674239",
     "models": [
@@ -5643,7 +5643,7 @@
                 "name": "carta-cap-table",
                 "source": {
                     "path": "plugins/carta-cap-table",
-                    "sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
+                    "sha": "d1b4c4cc14e67142432c5cf01e97c3036c524954",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
@@ -5862,7 +5862,7 @@
                     }
                 ]
             },
-            "last_updated": "2026-12-12T01:02:57Z",
+            "last_updated": "2026-12-13T23:57:45Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Carta Engineering"
@@ -5873,15 +5873,15 @@
                 "name": "carta-crm",
                 "source": {
                     "path": "plugins/carta-crm",
-                    "sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
+                    "sha": "a8286dfccdac96762f655bc7bde7748c7ebb7c17",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-crm",
-            "sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
+            "sha": "a8286dfccdac96762f655bc7bde7748c7ebb7c17",
             "source": "carta-crm@claude-plugins-official",
-            "source_sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
+            "source_sha": "a8286dfccdac96762f655bc7bde7748c7ebb7c17",
             "tokens": {},
             "unique_installs": 599,
             "version": "1.21.2"
@@ -6204,7 +6204,7 @@
                 "name": "carta-investors",
                 "source": {
                     "path": "plugins/carta-investors",
-                    "sha": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d",
+                    "sha": "d1b4c4cc14e67142432c5cf01e97c3036c524954",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
