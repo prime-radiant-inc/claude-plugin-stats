@@ -1,7 +1,7 @@
 {
-    "generated_at": "2026-12-14T07:24:49.531Z",
+    "generated_at": "2026-12-15T07:24:41.666Z",
     "installs_generated_at": "2026-12-11T06:00:25.944741+00:00",
-    "marketplace_sha": "c976f697a0dd0ea98e9836908c6954f490674239",
+    "marketplace_sha": "13c93bde72a6e3b1d001eab1bec73f9177f4fe1c",
     "models": [
         "claude-opus-4-7",
         "claude-sonnet-4-6"
@@ -5643,7 +5643,7 @@
                 "name": "carta-cap-table",
                 "source": {
                     "path": "plugins/carta-cap-table",
-                    "sha": "d1b4c4cc14e67142432c5cf01e97c3036c524954",
+                    "sha": "8e8cd4f39bc798b79dbc14185f552b36f0c4acd8",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
@@ -5873,7 +5873,7 @@
                 "name": "carta-crm",
                 "source": {
                     "path": "plugins/carta-crm",
-                    "sha": "a8286dfccdac96762f655bc7bde7748c7ebb7c17",
+                    "sha": "8e8cd4f39bc798b79dbc14185f552b36f0c4acd8",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
@@ -6204,7 +6204,7 @@
                 "name": "carta-investors",
                 "source": {
                     "path": "plugins/carta-investors",
-                    "sha": "d1b4c4cc14e67142432c5cf01e97c3036c524954",
+                    "sha": "8e8cd4f39bc798b79dbc14185f552b36f0c4acd8",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
@@ -18167,7 +18167,7 @@
                     {
                         "chars": {
                             "always_on": 170,
-                            "on_invoke": 15927
+                            "on_invoke": 15591
                         },
                         "name": "create-docker-mcp-tunnel"
                     }
@@ -18177,7 +18177,7 @@
                 "mcpServers": [],
                 "skills": []
             },
-            "last_updated": "2026-05-21T06:06:15Z",
+            "last_updated": "2026-12-14T23:36:35Z",
             "marketplace_entry": {
                 "author": {
                     "email": "support@anthropic.com",
@@ -18192,17 +18192,8 @@
             "plugin": "mcp-tunnels",
             "sha": null,
             "source": "mcp-tunnels@claude-plugins-official",
-            "source_sha": "529d105a7891249e14d9ec7fe53d78692a15bfa4",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 83,
-                    "on_invoke": 6835
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 51,
-                    "on_invoke": 4963
-                }
-            },
+            "source_sha": "13c93bde72a6e3b1d001eab1bec73f9177f4fe1c",
+            "tokens": {},
             "unique_installs": 2328
         },
         "mercadopago@claude-plugins-official": {
@@ -27904,7 +27895,7 @@
                 "mcpServers": [],
                 "skills": []
             },
-            "last_updated": "2026-12-11T16:27:58Z",
+            "last_updated": "2026-12-14T21:48:15Z",
             "marketplace_entry": {
                 "author": {
                     "email": "support@anthropic.com",
@@ -27915,15 +27906,15 @@
                 "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance",
                 "name": "security-guidance",
                 "source": "./plugins/security-guidance",
-                "version": "2.0.25"
+                "version": "2.0.26"
             },
             "plugin": "security-guidance",
             "sha": null,
             "source": "security-guidance@claude-plugins-official",
-            "source_sha": "c976f697a0dd0ea98e9836908c6954f490674239",
+            "source_sha": "088e6818e6fe62c5985270a28a25b00cbcd555ed",
             "tokens": {},
             "unique_installs": 275711,
-            "version": "2.0.25"
+            "version": "2.0.26"
         },
         "semgrep@claude-plugins-official": {
             "components": {
