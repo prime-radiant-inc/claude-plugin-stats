@@ -1,7 +1,7 @@
 {
-    "generated_at": "2026-12-16T07:25:18.900Z",
+    "generated_at": "2026-12-17T07:24:14.364Z",
     "installs_generated_at": "2026-12-11T06:00:25.944741+00:00",
-    "marketplace_sha": "2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5",
+    "marketplace_sha": "03ee161f621d745fa84a4b88e935cebdbf446fd3",
     "models": [
         "claude-opus-4-7",
         "claude-sonnet-4-6"
@@ -5643,7 +5643,7 @@
                 "name": "carta-cap-table",
                 "source": {
                     "path": "plugins/carta-cap-table",
-                    "sha": "25d246a37516f59df0ae4bf3c7291a2568aa4471",
+                    "sha": "a03b45fe28d73d87dab1367822c6caf5efe10522",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
@@ -5873,7 +5873,7 @@
                 "name": "carta-crm",
                 "source": {
                     "path": "plugins/carta-crm",
-                    "sha": "4ff89fa1a11b9de299b040a17ae6ef9cc16cb3a6",
+                    "sha": "a03b45fe28d73d87dab1367822c6caf5efe10522",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
@@ -6204,7 +6204,7 @@
                 "name": "carta-investors",
                 "source": {
                     "path": "plugins/carta-investors",
-                    "sha": "25d246a37516f59df0ae4bf3c7291a2568aa4471",
+                    "sha": "a03b45fe28d73d87dab1367822c6caf5efe10522",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
@@ -18111,13 +18111,6 @@
                 "skills": [
                     {
                         "chars": {
-                            "always_on": 429,
-                            "on_invoke": 7334
-                        },
-                        "name": "build-mcpb"
-                    },
-                    {
-                        "chars": {
                             "always_on": 482,
                             "on_invoke": 18459
                         },
@@ -18129,10 +18122,17 @@
                             "on_invoke": 11394
                         },
                         "name": "build-mcp-server"
+                    },
+                    {
+                        "chars": {
+                            "always_on": 429,
+                            "on_invoke": 7334
+                        },
+                        "name": "build-mcpb"
                     }
                 ]
             },
-            "last_updated": "2026-04-28T04:46:23+01:00",
+            "last_updated": "2026-12-16T13:36:40Z",
             "marketplace_entry": {
                 "author": {
                     "email": "support@anthropic.com",
@@ -18147,17 +18147,8 @@
             "plugin": "mcp-server-dev",
             "sha": null,
             "source": "mcp-server-dev@claude-plugins-official",
-            "source_sha": "f4b5494fb45946c1256e883001300dad87ffa036",
-            "tokens": {
-                "claude-opus-4-7": {
-                    "always_on": 507,
-                    "on_invoke": 14405
-                },
-                "claude-sonnet-4-6": {
-                    "always_on": 371,
-                    "on_invoke": 10620
-                }
-            },
+            "source_sha": "9e4737cc9952deb4cf4774b1d0322cefdc618d74",
+            "tokens": {},
             "unique_installs": 44153
         },
         "mcp-tunnels@claude-plugins-official": {
