@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-19T07:24:21.536Z",
+    "generated_at": "2026-12-20T07:24:12.698Z",
     "installs_generated_at": "2026-12-18T06:00:13.216148+00:00",
     "marketplace_sha": "c9308d8f85c0dd11919e9c9620743e5246980241",
     "models": [
@@ -5625,7 +5625,7 @@
                     }
                 ]
             },
-            "last_updated": "2026-12-18T23:12:19Z",
+            "last_updated": "2026-12-19T18:58:16Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Carta Engineering"
@@ -5636,15 +5636,15 @@
                 "name": "carta-cap-table",
                 "source": {
                     "path": "plugins/carta-cap-table",
-                    "sha": "1096799bde42cf175b5370ed8ca16bce11fc4ef1",
+                    "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-cap-table",
-            "sha": "1096799bde42cf175b5370ed8ca16bce11fc4ef1",
+            "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
             "source": "carta-cap-table@claude-plugins-official",
-            "source_sha": "1096799bde42cf175b5370ed8ca16bce11fc4ef1",
+            "source_sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
             "tokens": {},
             "unique_installs": 720,
             "version": "6.136.7"
@@ -5862,7 +5862,7 @@
                     }
                 ]
             },
-            "last_updated": "2026-12-18T23:12:19Z",
+            "last_updated": "2026-12-19T18:58:16Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Carta Engineering"
@@ -5873,15 +5873,15 @@
                 "name": "carta-crm",
                 "source": {
                     "path": "plugins/carta-crm",
-                    "sha": "1096799bde42cf175b5370ed8ca16bce11fc4ef1",
+                    "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-crm",
-            "sha": "1096799bde42cf175b5370ed8ca16bce11fc4ef1",
+            "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
             "source": "carta-crm@claude-plugins-official",
-            "source_sha": "1096799bde42cf175b5370ed8ca16bce11fc4ef1",
+            "source_sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
             "tokens": {},
             "unique_installs": 599,
             "version": "1.23.0"
@@ -6165,7 +6165,7 @@
                     }
                 ]
             },
-            "last_updated": "2026-12-18T23:12:19Z",
+            "last_updated": "2026-12-19T18:58:16Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Carta Engineering"
@@ -6176,18 +6176,18 @@
                 "name": "carta-investors",
                 "source": {
                     "path": "plugins/carta-investors",
-                    "sha": "1096799bde42cf175b5370ed8ca16bce11fc4ef1",
+                    "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-investors",
-            "sha": "1096799bde42cf175b5370ed8ca16bce11fc4ef1",
+            "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
             "source": "carta-investors@claude-plugins-official",
-            "source_sha": "1096799bde42cf175b5370ed8ca16bce11fc4ef1",
+            "source_sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
             "tokens": {},
             "unique_installs": 700,
-            "version": "7.113.34"
+            "version": "7.113.35"
         },
         "catalyst-by-zoho@claude-plugins-official": {
             "components": {
