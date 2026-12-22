@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-20T07:24:12.698Z",
+    "generated_at": "2026-12-22T07:24:13.548Z",
     "installs_generated_at": "2026-12-18T06:00:13.216148+00:00",
     "marketplace_sha": "c9308d8f85c0dd11919e9c9620743e5246980241",
     "models": [
@@ -5450,7 +5450,7 @@
                     },
                     {
                         "chars": {
-                            "always_on": 910,
+                            "always_on": 1003,
                             "on_invoke": 10354
                         },
                         "name": "carta-company-users"
@@ -5493,7 +5493,7 @@
                     {
                         "chars": {
                             "always_on": 706,
-                            "on_invoke": 12603
+                            "on_invoke": 12790
                         },
                         "name": "carta-field-definitions"
                     },
@@ -5521,7 +5521,7 @@
                     {
                         "chars": {
                             "always_on": 1572,
-                            "on_invoke": 40772
+                            "on_invoke": 40936
                         },
                         "name": "carta-manage-securities"
                     },
@@ -5576,8 +5576,8 @@
                     },
                     {
                         "chars": {
-                            "always_on": 1600,
-                            "on_invoke": 12695
+                            "always_on": 1571,
+                            "on_invoke": 22219
                         },
                         "name": "carta-share-classes"
                     },
@@ -5625,7 +5625,7 @@
                     }
                 ]
             },
-            "last_updated": "2026-12-19T18:58:16Z",
+            "last_updated": "2026-12-21T23:38:52Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Carta Engineering"
@@ -5636,18 +5636,18 @@
                 "name": "carta-cap-table",
                 "source": {
                     "path": "plugins/carta-cap-table",
-                    "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
+                    "sha": "0d031cc465c11cb94ddad38a5d113ac037eb2569",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-cap-table",
-            "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
+            "sha": "0d031cc465c11cb94ddad38a5d113ac037eb2569",
             "source": "carta-cap-table@claude-plugins-official",
-            "source_sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
+            "source_sha": "0d031cc465c11cb94ddad38a5d113ac037eb2569",
             "tokens": {},
             "unique_installs": 720,
-            "version": "6.136.7"
+            "version": "6.137.4"
         },
         "carta-crm@claude-plugins-official": {
             "components": {
@@ -5862,7 +5862,7 @@
                     }
                 ]
             },
-            "last_updated": "2026-12-19T18:58:16Z",
+            "last_updated": "2026-12-21T23:38:52Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Carta Engineering"
@@ -5873,18 +5873,18 @@
                 "name": "carta-crm",
                 "source": {
                     "path": "plugins/carta-crm",
-                    "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
+                    "sha": "0d031cc465c11cb94ddad38a5d113ac037eb2569",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-crm",
-            "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
+            "sha": "0d031cc465c11cb94ddad38a5d113ac037eb2569",
             "source": "carta-crm@claude-plugins-official",
-            "source_sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
+            "source_sha": "0d031cc465c11cb94ddad38a5d113ac037eb2569",
             "tokens": {},
             "unique_installs": 599,
-            "version": "1.23.0"
+            "version": "1.23.1"
         },
         "carta-investors@claude-plugins-official": {
             "components": {
@@ -5942,7 +5942,7 @@
                     {
                         "chars": {
                             "always_on": 984,
-                            "on_invoke": 43134
+                            "on_invoke": 43148
                         },
                         "name": "carta-consolidating-financial-reports"
                     },
@@ -5962,7 +5962,7 @@
                     },
                     {
                         "chars": {
-                            "always_on": 1029,
+                            "always_on": 1013,
                             "on_invoke": 18861
                         },
                         "name": "carta-download-firm-document"
@@ -5977,7 +5977,7 @@
                     {
                         "chars": {
                             "always_on": 980,
-                            "on_invoke": 78699
+                            "on_invoke": 82394
                         },
                         "name": "carta-form-adv"
                     },
@@ -6053,7 +6053,7 @@
                     },
                     {
                         "chars": {
-                            "always_on": 935,
+                            "always_on": 907,
                             "on_invoke": 60593
                         },
                         "name": "carta-lpa-audit"
@@ -6074,7 +6074,7 @@
                     },
                     {
                         "chars": {
-                            "always_on": 1013,
+                            "always_on": 1027,
                             "on_invoke": 29747
                         },
                         "name": "carta-manco-reporting"
@@ -6144,7 +6144,7 @@
                     },
                     {
                         "chars": {
-                            "always_on": 1035,
+                            "always_on": 996,
                             "on_invoke": 19274
                         },
                         "name": "carta-upload-firm-document"
@@ -6152,7 +6152,7 @@
                     {
                         "chars": {
                             "always_on": 1030,
-                            "on_invoke": 36050
+                            "on_invoke": 36099
                         },
                         "name": "carta-waterfall-modeling"
                     },
@@ -6165,7 +6165,7 @@
                     }
                 ]
             },
-            "last_updated": "2026-12-19T18:58:16Z",
+            "last_updated": "2026-12-21T23:38:52Z",
             "marketplace_entry": {
                 "author": {
                     "name": "Carta Engineering"
@@ -6176,18 +6176,18 @@
                 "name": "carta-investors",
                 "source": {
                     "path": "plugins/carta-investors",
-                    "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
+                    "sha": "0d031cc465c11cb94ddad38a5d113ac037eb2569",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
             },
             "plugin": "carta-investors",
-            "sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
+            "sha": "0d031cc465c11cb94ddad38a5d113ac037eb2569",
             "source": "carta-investors@claude-plugins-official",
-            "source_sha": "bc82ea731ebd6536f0082b7058ed7318dfab8719",
+            "source_sha": "0d031cc465c11cb94ddad38a5d113ac037eb2569",
             "tokens": {},
             "unique_installs": 700,
-            "version": "7.113.35"
+            "version": "7.113.67"
         },
         "catalyst-by-zoho@claude-plugins-official": {
             "components": {
