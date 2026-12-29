@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-25T07:24:10.699Z",
+    "generated_at": "2026-12-29T07:24:09.727Z",
     "installs_generated_at": "2026-12-25T06:00:14.112496+00:00",
     "marketplace_sha": "c9308d8f85c0dd11919e9c9620743e5246980241",
     "models": [
@@ -5636,7 +5636,7 @@
                 "name": "carta-cap-table",
                 "source": {
                     "path": "plugins/carta-cap-table",
-                    "sha": "710aaa39d20f7d6a9bcab82b064e08d1c60068f3",
+                    "sha": "ddadeed1c49749e393693747163814b2e8cb0c69",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
@@ -5873,7 +5873,7 @@
                 "name": "carta-crm",
                 "source": {
                     "path": "plugins/carta-crm",
-                    "sha": "710aaa39d20f7d6a9bcab82b064e08d1c60068f3",
+                    "sha": "ddadeed1c49749e393693747163814b2e8cb0c69",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
@@ -6176,7 +6176,7 @@
                 "name": "carta-investors",
                 "source": {
                     "path": "plugins/carta-investors",
-                    "sha": "710aaa39d20f7d6a9bcab82b064e08d1c60068f3",
+                    "sha": "ddadeed1c49749e393693747163814b2e8cb0c69",
                     "source": "git-subdir",
                     "url": "https://github.com/carta/plugins"
                 }
